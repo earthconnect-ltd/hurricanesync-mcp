@@ -1,0 +1,10 @@
+{
+  "name": "hurricanesync",
+  "version": "1.0.0",
+  "description": "Plan and draft social posts with AI. Every post waits for a person to approve it.",
+  "mcpServers": {
+    "hurricanesync": {
+      "httpUrl": "https://api.hurricanesync.com/mcp"
+    }
+  }
+}
