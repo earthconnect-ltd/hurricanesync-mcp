@@ -26,7 +26,7 @@ This repository is a public listing for the hosted HurricaneSync MCP server. It 
 
 **Claude Code:** `claude mcp add --transport http hurricanesync https://api.hurricanesync.com/mcp`
 
-**Gemini CLI:** `gemini extensions install https://github.com/webdevelopbygeo/hurricanesync-mcp`
+**Gemini CLI:** `gemini extensions install https://github.com/earthconnect-ltd/hurricanesync-mcp`
 
 **Any other MCP client:** add a remote server with the URL above and sign in when asked.
 
