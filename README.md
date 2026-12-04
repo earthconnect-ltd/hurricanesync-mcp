@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/35870740/README.md)
 # HurricaneSync MCP connector
 
 Plan and draft social posts with AI. The AI only writes drafts; every post waits for a person to approve it inside HurricaneSync. The AI cannot publish, approve or delete anything.
